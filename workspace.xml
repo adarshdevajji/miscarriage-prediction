@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="303b1a13-7550-4fd7-939d-d3ebc5ae9732" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch" beforeDir="false" afterPath="$PROJECT_DIR$/WombWatch" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/app/(tabs)/_layout.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/app/(tabs)/explore.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/app/(tabs)/index.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/app/+not-found.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/app/_layout.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/components/Collapsible.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/components/ExternalLink.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/components/HapticTab.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/components/HelloWave.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/components/ParallaxScrollView.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/components/ThemedText.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/components/ThemedView.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/components/ui/IconSymbol.ios.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/components/ui/IconSymbol.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/components/ui/TabBarBackground.ios.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/components/ui/TabBarBackground.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/constants/Colors.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/hooks/useColorScheme.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/hooks/useColorScheme.web.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/hooks/useThemeColor.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/WombWatch/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/WombWatch/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WombWatch/scripts/reset-project.js" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="329Zxj8DhwueBPXJDmJeCFDRK82" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/final_year_major_project_66G5,E1/Major-project-66G5,66E1",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "ts.external.directory.path": "C:\\final_year_major_project_66G5,E1\\Major-project-66G5,66E1\\node_modules\\typescript\\lib",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="ReactDesignerToolWindowState">
+    <option name="myId2Visible">
+      <map>
+        <entry key="com.intellij.reactbuddy.reactComponents" value="false" />
+        <entry key="com.intellij.reactbuddy.reactInspector" value="false" />
+        <entry key="com.intellij.reactbuddy.storybook" value="false" />
+      </map>
+    </option>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-6a121458b545-JavaScript-WS-251.25410.117" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="303b1a13-7550-4fd7-939d-d3ebc5ae9732" name="Changes" comment="" />
+      <created>1756834996412</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1756834996412</updated>
+      <workItem from="1756834998341" duration="835000" />
+      <workItem from="1756905480380" duration="317000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
